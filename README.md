@@ -9,6 +9,28 @@ Each lesson lives on its own branch. `main` only holds this index.
 | Lesson | Branch |
 | --- | --- |
 | [Union Types](https://dotnetacademy.dev/lesson/c-15-union-types-one-value-a-closed-set-of-types/359) | [`csharp15-union-types`](https://github.com/Fcakiroglu16/dotnetacademy/tree/csharp15-union-types) |
+| [Collection Expression Arguments](https://dotnetacademy.dev/lesson/c-15-collection-expressions-with-constructor-arguments/466) | [`csharp15-collection-expression-arguments`](https://github.com/Fcakiroglu16/dotnetacademy/tree/csharp15-collection-expression-arguments) |
+| [Closed Hierarchies](https://dotnetacademy.dev/lesson/c-15-closed-hierarchies-and-exhaustive-switch-expressions/469) | [`csharp15-closed-hierarchies`](https://github.com/Fcakiroglu16/dotnetacademy/tree/csharp15-closed-hierarchies) |
+| [Extension Indexers](https://dotnetacademy.dev/lesson/c-15-extension-indexers-for-types-you-do-not-own/468) | [`csharp15-extension-indexers`](https://github.com/Fcakiroglu16/dotnetacademy/tree/csharp15-extension-indexers) |
+| [Labeled Loops](https://dotnetacademy.dev/lesson/c-15-labeled-break-and-continue-in-nested-loops/467) | [`csharp15-labeled-break-continue`](https://github.com/Fcakiroglu16/dotnetacademy/tree/csharp15-labeled-break-continue) |
+| [Static Interface Compatibility](https://dotnetacademy.dev/lesson/c-15-static-interface-helpers-on-older-targets/470) | [`csharp15-static-interface-compatibility`](https://github.com/Fcakiroglu16/dotnetacademy/tree/csharp15-static-interface-compatibility) |
+| [Memory Safety Preview](https://dotnetacademy.dev/lesson/c-15-memory-safety-preview-and-unsafe-call-sites/471) | [`csharp15-memory-safety-preview`](https://github.com/Fcakiroglu16/dotnetacademy/tree/csharp15-memory-safety-preview) |
+
+## .NET 11 and ASP.NET Core 11
+
+| Lesson | Branch |
+| --- | --- |
+| [Runtime Async](https://dotnetacademy.dev/lesson/net-11-runtime-async-and-compiler-generated-state-machines/473) | [`dotnet11-runtime-async`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-runtime-async) |
+| [JSON Lines](https://dotnetacademy.dev/lesson/net-11-json-lines-streaming-with-systemtextjson/472) | [`dotnet11-json-lines`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-json-lines) |
+| [Zstandard](https://dotnetacademy.dev/lesson/net-11-zstandard-compression-with-zstandardstream/474) | [`dotnet11-zstandard`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-zstandard) |
+| [Decimal Floating Point](https://dotnetacademy.dev/lesson/net-11-decimal128-and-ieee-754-decimal-floating-point/475) | [`dotnet11-decimal-floating-point`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-decimal-floating-point) |
+| [Unicode Newlines](https://dotnetacademy.dev/lesson/net-11-regex-anynewline-for-mixed-line-endings/476) | [`dotnet11-regex-any-newline`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-regex-any-newline) |
+| [LINQ FullJoin](https://dotnetacademy.dev/lesson/net-11-linq-fulljoin-for-reconciliation-reports/477) | [`dotnet11-linq-full-join`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-linq-full-join) |
+| [Process Output Capture](https://dotnetacademy.dev/lesson/net-11-process-run-and-capture-for-child-programs/479) | [`dotnet11-process-capture`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-process-capture) |
+| [File-Based App Includes](https://dotnetacademy.dev/lesson/net-11-file-based-apps-with-the-include-directive/478) | [`dotnet11-sdk-file-includes`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-sdk-file-includes) |
+| [CLI Environment Variables](https://dotnetacademy.dev/lesson/net-11-dotnet-run-environment-variables-with-e/480) | [`dotnet11-sdk-run-environment`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-sdk-run-environment) |
+| [Minimal API Binding Failures](https://dotnetacademy.dev/lesson/aspnet-core-11-endpoint-filters-observe-binding-failures/481) | [`aspnet11-binding-failure-filters`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet11-binding-failure-filters) |
+| [OpenAPI Response Media Types](https://dotnetacademy.dev/lesson/aspnet-core-11-openapi-documents-multiple-response-media-types/482) | [`aspnet11-openapi-response-media-types`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet11-openapi-response-media-types) |
 
 ## Entity Framework Core
 
@@ -18,6 +40,7 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [EF Core 11: Indexing and Querying Nested Complex Types](https://dotnetacademy.dev/lesson/ef-core-11-indexing-and-querying-nested-complex-types/362) | [`efcore11-nested-complex-indexes`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-nested-complex-indexes) |
 | [PostgreSQL Connection Pooling in .NET: Preventing Connection Exhaustion with Npgsql and EF Core](https://dotnetacademy.dev/lesson/postgresql-connection-pooling-in-net-preventing-connection-exhaustion-with-npgsql-and-ef-core/363) | [`postgres-connection-pooling`](https://github.com/Fcakiroglu16/dotnetacademy/tree/postgres-connection-pooling) |
 | [EF Core 11 Migrations: Constraint-Free Relationships, Snapshot Conflicts and the dotnet-ef Config File](https://dotnetacademy.dev/lesson/ef-core-11-migrations-constraint-free-relationships-snapshot-conflicts-and-the-dotnet-ef-config-file/365) | [`efcore11-migrations-for-teams`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-migrations-for-teams) |
+| [SQLite Ordered Aggregation](https://dotnetacademy.dev/lesson/ef-core-11-ordered-string-aggregation-in-sqlite/483) | [`efcore11-sqlite-ordered-aggregation`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-sqlite-ordered-aggregation) |
 
 ## Claude Code
 
