@@ -1,57 +1,28 @@
-# dotnetacademy
+# .NET 11 Runtime Async and Compiler-Generated State Machines
 
-Source code for the lessons on [dotnetacademy.dev](https://dotnetacademy.dev).
+Runtime Async lets .NET manage suspension and resumption of eligible async methods. One practical way to see what changed is to compile the same method twice and inspect its state-machine metadata.
 
-Each lesson lives on its own branch. `main` only holds this index.
+`Features=runtime-async=on` opts a `net11.0` project into Runtime Async. The sample compares the emitted `AsyncStateMachineAttribute` with the option enabled and disabled. This demonstrates a compilation difference. Measuring latency or allocations requires a benchmark suited to your workload.
 
-## C# 15 (.NET 11)
+## Run the example
 
-| Lesson | Branch |
-| --- | --- |
-| [Union Types](https://dotnetacademy.dev/lesson/c-15-union-types-one-value-a-closed-set-of-types/359) | [`csharp15-union-types`](https://github.com/Fcakiroglu16/dotnetacademy/tree/csharp15-union-types) |
-
-## Entity Framework Core
-
-| Lesson | Branch |
-| --- | --- |
-| [EF Core Migrations the Right Way: Migration Bundles in CI/CD](https://dotnetacademy.dev/lesson/ef-core-migrations-the-right-way-migration-bundles-in-cicd/360) | [`efcore-migration-bundles`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore-migration-bundles) |
-| [EF Core 11: Indexing and Querying Nested Complex Types](https://dotnetacademy.dev/lesson/ef-core-11-indexing-and-querying-nested-complex-types/362) | [`efcore11-nested-complex-indexes`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-nested-complex-indexes) |
-| [PostgreSQL Connection Pooling in .NET: Preventing Connection Exhaustion with Npgsql and EF Core](https://dotnetacademy.dev/lesson/postgresql-connection-pooling-in-net-preventing-connection-exhaustion-with-npgsql-and-ef-core/363) | [`postgres-connection-pooling`](https://github.com/Fcakiroglu16/dotnetacademy/tree/postgres-connection-pooling) |
-| [EF Core 11 Migrations: Constraint-Free Relationships, Snapshot Conflicts and the dotnet-ef Config File](https://dotnetacademy.dev/lesson/ef-core-11-migrations-constraint-free-relationships-snapshot-conflicts-and-the-dotnet-ef-config-file/365) | [`efcore11-migrations-for-teams`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-migrations-for-teams) |
-
-## Claude Code
-
-| Lesson | Branch |
-| --- | --- |
-| [Claude Code Permissions for .NET Projects: Allow, Ask and Deny](https://dotnetacademy.dev/lesson/claude-code-permissions-for-net-projects-allow-ask-and-deny/361) | [`claude-code-dotnet-permissions`](https://github.com/Fcakiroglu16/dotnetacademy/tree/claude-code-dotnet-permissions) |
-
-## Modular Monolith
-
-| Lesson | Branch |
-| --- | --- |
-| [Modular Monolith in ASP.NET Core with IHostingStartup: Choose Your Modules at Startup](https://dotnetacademy.dev/lesson/modular-monolith-in-aspnet-core-with-ihostingstartup-choose-your-modules-at-startup/364) | [`aspnet-modular-monolith`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-modular-monolith) |
-
-## Kubernetes Gateway API
-
-Branches are cumulative: each one builds on the one before it. Run `scripts/cluster-up.sh` (kind, Docker, Helm).
-
-| Lesson | Branch |
-| --- | --- |
-| [Kubernetes Gateway API Fundamentals: GatewayClass, Gateway, Routes and Status Conditions](https://dotnetacademy.dev/lesson/kubernetes-gateway-api-fundamentals-gatewayclass-gateway-routes-and-status-conditions/366) | [`gateway-api-fundamentals`](https://github.com/Fcakiroglu16/dotnetacademy/tree/gateway-api-fundamentals) |
-| [Gateway API with NGINX Gateway Fabric: Installation, Routing and NGINX Extensions](https://dotnetacademy.dev/lesson/gateway-api-with-nginx-gateway-fabric-installation-routing-and-nginx-extensions/367) | [`gateway-api-nginx-gateway-fabric`](https://github.com/Fcakiroglu16/dotnetacademy/tree/gateway-api-nginx-gateway-fabric) |
-| [Gateway API with Traefik: Running the Same Routes on a Second Implementation](https://dotnetacademy.dev/lesson/gateway-api-with-traefik-running-the-same-routes-on-a-second-implementation/368) | [`gateway-api-traefik`](https://github.com/Fcakiroglu16/dotnetacademy/tree/gateway-api-traefik) |
-| [HTTPRoute Matching and Filters: Headers, Query Parameters, Redirects, Rewrites and Mirroring](https://dotnetacademy.dev/lesson/httproute-matching-and-filters-headers-query-parameters-redirects-rewrites-and-mirroring/369) | [`gateway-api-httproute-matching`](https://github.com/Fcakiroglu16/dotnetacademy/tree/gateway-api-httproute-matching) |
-| [HTTPS with Gateway API and cert-manager: Automatic Certificates and HTTP to HTTPS Redirects](https://dotnetacademy.dev/lesson/https-with-gateway-api-and-cert-manager-automatic-certificates-and-http-to-https-redirects/370) | [`gateway-api-https-cert-manager`](https://github.com/Fcakiroglu16/dotnetacademy/tree/gateway-api-https-cert-manager) |
-| [Canary and Blue/Green Releases with Gateway API Traffic Weights](https://dotnetacademy.dev/lesson/canary-and-bluegreen-releases-with-gateway-api-traffic-weights/371) | [`gateway-api-traffic-splitting`](https://github.com/Fcakiroglu16/dotnetacademy/tree/gateway-api-traffic-splitting) |
-| [Sharing a Gateway Across Namespaces: ReferenceGrant and GRPCRoute for .NET gRPC](https://dotnetacademy.dev/lesson/sharing-a-gateway-across-namespaces-referencegrant-and-grpcroute-for-net-grpc/372) | [`gateway-api-referencegrant-grpcroute`](https://github.com/Fcakiroglu16/dotnetacademy/tree/gateway-api-referencegrant-grpcroute) |
-
-## Running a lesson
+Use the .NET 11 SDK. Tested with `11.0.100`. Run from the branch root.
 
 ```bash
-git clone https://github.com/Fcakiroglu16/dotnetacademy.git
-cd dotnetacademy
-git switch csharp15-union-types
-dotnet run --project src/UnionTypes.ConsoleApp
+dotnet run --project src
 ```
 
-The EF Core lessons need Docker and the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) (the EF Core 11 lesson needs .NET 11). The C# 15 lessons need the [.NET 11 SDK](https://dotnet.microsoft.com/download/dotnet/11.0) (RC 2 or later).
+Expected output
+
+```text
+Count: 3
+Compiler-generated state machine: False
+```
+
+Run the second command with runtime async disabled and the same method reports True for the compiler-generated state machine. The sample checks metadata and the result returned after Task.Yield.
+
+```bash
+dotnet run --project src --artifacts-path artifacts/classic -p:Features=runtime-async=off
+```
+
+[Microsoft Learn release notes](https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-11/runtime#runtime-async)
