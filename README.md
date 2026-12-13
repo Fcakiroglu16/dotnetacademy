@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-[Idempotent POST Endpoints in ASP.NET Core with Idempotency Keys](https://dotnetacademy.dev/LESSON_URL).
+[Idempotent POST Endpoints in ASP.NET Core with Idempotency Keys](https://dotnetacademy.dev/lesson/idempotent-post-endpoints-in-aspnet-core-with-idempotency-keys/486).
 
 ```csharp
 // The database decides which request owns a key.
