@@ -1,5 +1,7 @@
 # Securing an ASP.NET Core MCP Server with JWT Bearer Tokens
 
+![cover](cover.png)
+
 Source code for the dotnetacademy.dev lesson
 [Securing an ASP.NET Core MCP Server with JWT Bearer Tokens](https://dotnetacademy.dev/lesson/securing-an-aspnet-core-mcp-server-with-jwt-bearer-tokens/485).
 
