@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MartenUnions.Tests/MartenUnions.Tests.csproj" />
+  <Project Path="MartenUnions/MartenUnions.csproj" />
+</Solution>
