@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="McpJwt.Server/McpJwt.Server.csproj" />
+  <Project Path="McpJwt.Tests/McpJwt.Tests.csproj" />
+</Solution>
