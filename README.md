@@ -15,6 +15,7 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [Labeled Loops](https://dotnetacademy.dev/lesson/c-15-labeled-break-and-continue-in-nested-loops/467) | [`csharp15-labeled-break-continue`](https://github.com/Fcakiroglu16/dotnetacademy/tree/csharp15-labeled-break-continue) |
 | [Static Interface Compatibility](https://dotnetacademy.dev/lesson/c-15-static-interface-helpers-on-older-targets/470) | [`csharp15-static-interface-compatibility`](https://github.com/Fcakiroglu16/dotnetacademy/tree/csharp15-static-interface-compatibility) |
 | [Memory Safety Preview](https://dotnetacademy.dev/lesson/c-15-memory-safety-preview-and-unsafe-call-sites/471) | [`csharp15-memory-safety-preview`](https://github.com/Fcakiroglu16/dotnetacademy/tree/csharp15-memory-safety-preview) |
+| [Union Types in Marten 10](https://dotnetacademy.dev/lesson/c-15-union-types-in-marten-10-linq-queries-and-events/484) | [`marten10-union-types`](https://github.com/Fcakiroglu16/dotnetacademy/tree/marten10-union-types) |
 
 ## .NET 11 and ASP.NET Core 11
 
@@ -31,6 +32,12 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [CLI Environment Variables](https://dotnetacademy.dev/lesson/net-11-dotnet-run-environment-variables-with-e/480) | [`dotnet11-sdk-run-environment`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-sdk-run-environment) |
 | [Minimal API Binding Failures](https://dotnetacademy.dev/lesson/aspnet-core-11-endpoint-filters-observe-binding-failures/481) | [`aspnet11-binding-failure-filters`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet11-binding-failure-filters) |
 | [OpenAPI Response Media Types](https://dotnetacademy.dev/lesson/aspnet-core-11-openapi-documents-multiple-response-media-types/482) | [`aspnet11-openapi-response-media-types`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet11-openapi-response-media-types) |
+
+## ASP.NET Core Security
+
+| Lesson | Branch |
+| --- | --- |
+| [Securing an ASP.NET Core MCP Server with JWT Bearer Tokens](https://dotnetacademy.dev/lesson/securing-an-aspnet-core-mcp-server-with-jwt-bearer-tokens/485) | [`mcp-server-jwt-bearer`](https://github.com/Fcakiroglu16/dotnetacademy/tree/mcp-server-jwt-bearer) |
 
 ## Entity Framework Core
 
