@@ -38,6 +38,7 @@ Each lesson lives on its own branch. `main` only holds this index.
 | Lesson | Branch |
 | --- | --- |
 | [Securing an ASP.NET Core MCP Server with JWT Bearer Tokens](https://dotnetacademy.dev/lesson/securing-an-aspnet-core-mcp-server-with-jwt-bearer-tokens/485) | [`mcp-server-jwt-bearer`](https://github.com/Fcakiroglu16/dotnetacademy/tree/mcp-server-jwt-bearer) |
+| [Idempotent POST Endpoints in ASP.NET Core with Idempotency Keys](https://dotnetacademy.dev/lesson/idempotent-post-endpoints-in-aspnet-core-with-idempotency-keys/486) | [`aspnet-idempotency-keys`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-idempotency-keys) |
 
 ## Entity Framework Core
 
