@@ -1,5 +1,7 @@
 # C# 15 Union Types in Marten 10: LINQ Queries and Events
 
+![cover](cover.png)
+
 Source code for the dotnetacademy.dev lesson
 [C# 15 Union Types in Marten 10: LINQ Queries and Events](https://dotnetacademy.dev/lesson/c-15-union-types-in-marten-10-linq-queries-and-events/484).
 
