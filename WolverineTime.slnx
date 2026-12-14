@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="WolverineTime/WolverineTime.csproj" />
+  <Project Path="WolverineTime.Tests/WolverineTime.Tests.csproj" />
+</Solution>
