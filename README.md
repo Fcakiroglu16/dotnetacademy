@@ -32,6 +32,7 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [CLI Environment Variables](https://dotnetacademy.dev/lesson/net-11-dotnet-run-environment-variables-with-e/480) | [`dotnet11-sdk-run-environment`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-sdk-run-environment) |
 | [Minimal API Binding Failures](https://dotnetacademy.dev/lesson/aspnet-core-11-endpoint-filters-observe-binding-failures/481) | [`aspnet11-binding-failure-filters`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet11-binding-failure-filters) |
 | [OpenAPI Response Media Types](https://dotnetacademy.dev/lesson/aspnet-core-11-openapi-documents-multiple-response-media-types/482) | [`aspnet11-openapi-response-media-types`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet11-openapi-response-media-types) |
+| [PDB Path in the PE Debug Directory](https://dotnetacademy.dev/lesson/the-pdb-path-inside-your-release-dll-read-the-pe-debug-directory-and-hide-it/488) | [`dotnet-pe-debug-directory`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet-pe-debug-directory) |
 
 ## ASP.NET Core Security
 
@@ -49,6 +50,12 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [PostgreSQL Connection Pooling in .NET: Preventing Connection Exhaustion with Npgsql and EF Core](https://dotnetacademy.dev/lesson/postgresql-connection-pooling-in-net-preventing-connection-exhaustion-with-npgsql-and-ef-core/363) | [`postgres-connection-pooling`](https://github.com/Fcakiroglu16/dotnetacademy/tree/postgres-connection-pooling) |
 | [EF Core 11 Migrations: Constraint-Free Relationships, Snapshot Conflicts and the dotnet-ef Config File](https://dotnetacademy.dev/lesson/ef-core-11-migrations-constraint-free-relationships-snapshot-conflicts-and-the-dotnet-ef-config-file/365) | [`efcore11-migrations-for-teams`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-migrations-for-teams) |
 | [SQLite Ordered Aggregation](https://dotnetacademy.dev/lesson/ef-core-11-ordered-string-aggregation-in-sqlite/483) | [`efcore11-sqlite-ordered-aggregation`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-sqlite-ordered-aggregation) |
+
+## Unit Testing in .NET
+
+| Lesson | Branch |
+| --- | --- |
+| [Wolverine 7: Testing Saga Timeouts by Advancing a Fake Clock](https://dotnetacademy.dev/lesson/wolverine-7-testing-saga-timeouts-by-advancing-a-fake-clock/487) | [`wolverine7-timeprovider-testing`](https://github.com/Fcakiroglu16/dotnetacademy/tree/wolverine7-timeprovider-testing) |
 
 ## Claude Code
 
