@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Variants/">
+    <Project Path="Variants/Variant.CiBuild/Variant.CiBuild.csproj" />
+    <Project Path="Variants/Variant.Default/Variant.Default.csproj" />
+    <Project Path="Variants/Variant.Embedded/Variant.Embedded.csproj" />
+    <Project Path="Variants/Variant.NoPdb/Variant.NoPdb.csproj" />
+    <Project Path="Variants/Variant.PathMap/Variant.PathMap.csproj" />
+  </Folder>
+  <Project Path="PeDebugDirectory.Tests/PeDebugDirectory.Tests.csproj" />
+  <Project Path="PeDebugDirectory/PeDebugDirectory.csproj" />
+</Solution>
