@@ -1,88 +1,35 @@
-# dotnetacademy
+# Wolverine 7: Testing Saga Timeouts by Advancing a Fake Clock
 
-Source code for the lessons on [dotnetacademy.dev](https://dotnetacademy.dev).
+![cover](cover.png)
 
-Each lesson lives on its own branch. `main` only holds this index.
+Source code for the dotnetacademy.dev lesson
+[Wolverine 7: Testing Saga Timeouts by Advancing a Fake Clock](https://dotnetacademy.dev/lesson/wolverine-7-testing-saga-timeouts-by-advancing-a-fake-clock/487).
 
-## C# 15 (.NET 11)
+```csharp
+opts.Services.AddSingleton(clock); // a FakeTimeProvider
 
-| Lesson | Branch |
-| --- | --- |
-| [Union Types](https://dotnetacademy.dev/lesson/c-15-union-types-one-value-a-closed-set-of-types/359) | [`csharp15-union-types`](https://github.com/Fcakiroglu16/dotnetacademy/tree/csharp15-union-types) |
-| [Collection Expression Arguments](https://dotnetacademy.dev/lesson/c-15-collection-expressions-with-constructor-arguments/466) | [`csharp15-collection-expression-arguments`](https://github.com/Fcakiroglu16/dotnetacademy/tree/csharp15-collection-expression-arguments) |
-| [Closed Hierarchies](https://dotnetacademy.dev/lesson/c-15-closed-hierarchies-and-exhaustive-switch-expressions/469) | [`csharp15-closed-hierarchies`](https://github.com/Fcakiroglu16/dotnetacademy/tree/csharp15-closed-hierarchies) |
-| [Extension Indexers](https://dotnetacademy.dev/lesson/c-15-extension-indexers-for-types-you-do-not-own/468) | [`csharp15-extension-indexers`](https://github.com/Fcakiroglu16/dotnetacademy/tree/csharp15-extension-indexers) |
-| [Labeled Loops](https://dotnetacademy.dev/lesson/c-15-labeled-break-and-continue-in-nested-loops/467) | [`csharp15-labeled-break-continue`](https://github.com/Fcakiroglu16/dotnetacademy/tree/csharp15-labeled-break-continue) |
-| [Static Interface Compatibility](https://dotnetacademy.dev/lesson/c-15-static-interface-helpers-on-older-targets/470) | [`csharp15-static-interface-compatibility`](https://github.com/Fcakiroglu16/dotnetacademy/tree/csharp15-static-interface-compatibility) |
-| [Memory Safety Preview](https://dotnetacademy.dev/lesson/c-15-memory-safety-preview-and-unsafe-call-sites/471) | [`csharp15-memory-safety-preview`](https://github.com/Fcakiroglu16/dotnetacademy/tree/csharp15-memory-safety-preview) |
-| [Union Types in Marten 10](https://dotnetacademy.dev/lesson/c-15-union-types-in-marten-10-linq-queries-and-events/484) | [`marten10-union-types`](https://github.com/Fcakiroglu16/dotnetacademy/tree/marten10-union-types) |
+public record CheckSettlement(Guid Id) : TimeoutMessage(10.Minutes());
+public record SettlementDeadline(Guid Id) : TimeoutMessage(90.Minutes());
 
-## .NET 11 and ASP.NET Core 11
-
-| Lesson | Branch |
-| --- | --- |
-| [Runtime Async](https://dotnetacademy.dev/lesson/net-11-runtime-async-and-compiler-generated-state-machines/473) | [`dotnet11-runtime-async`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-runtime-async) |
-| [JSON Lines](https://dotnetacademy.dev/lesson/net-11-json-lines-streaming-with-systemtextjson/472) | [`dotnet11-json-lines`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-json-lines) |
-| [Zstandard](https://dotnetacademy.dev/lesson/net-11-zstandard-compression-with-zstandardstream/474) | [`dotnet11-zstandard`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-zstandard) |
-| [Decimal Floating Point](https://dotnetacademy.dev/lesson/net-11-decimal128-and-ieee-754-decimal-floating-point/475) | [`dotnet11-decimal-floating-point`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-decimal-floating-point) |
-| [Unicode Newlines](https://dotnetacademy.dev/lesson/net-11-regex-anynewline-for-mixed-line-endings/476) | [`dotnet11-regex-any-newline`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-regex-any-newline) |
-| [LINQ FullJoin](https://dotnetacademy.dev/lesson/net-11-linq-fulljoin-for-reconciliation-reports/477) | [`dotnet11-linq-full-join`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-linq-full-join) |
-| [Process Output Capture](https://dotnetacademy.dev/lesson/net-11-process-run-and-capture-for-child-programs/479) | [`dotnet11-process-capture`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-process-capture) |
-| [File-Based App Includes](https://dotnetacademy.dev/lesson/net-11-file-based-apps-with-the-include-directive/478) | [`dotnet11-sdk-file-includes`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-sdk-file-includes) |
-| [CLI Environment Variables](https://dotnetacademy.dev/lesson/net-11-dotnet-run-environment-variables-with-e/480) | [`dotnet11-sdk-run-environment`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-sdk-run-environment) |
-| [Minimal API Binding Failures](https://dotnetacademy.dev/lesson/aspnet-core-11-endpoint-filters-observe-binding-failures/481) | [`aspnet11-binding-failure-filters`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet11-binding-failure-filters) |
-| [OpenAPI Response Media Types](https://dotnetacademy.dev/lesson/aspnet-core-11-openapi-documents-multiple-response-media-types/482) | [`aspnet11-openapi-response-media-types`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet11-openapi-response-media-types) |
-
-## ASP.NET Core Security
-
-| Lesson | Branch |
-| --- | --- |
-| [Securing an ASP.NET Core MCP Server with JWT Bearer Tokens](https://dotnetacademy.dev/lesson/securing-an-aspnet-core-mcp-server-with-jwt-bearer-tokens/485) | [`mcp-server-jwt-bearer`](https://github.com/Fcakiroglu16/dotnetacademy/tree/mcp-server-jwt-bearer) |
-| [Idempotent POST Endpoints in ASP.NET Core with Idempotency Keys](https://dotnetacademy.dev/lesson/idempotent-post-endpoints-in-aspnet-core-with-idempotency-keys/486) | [`aspnet-idempotency-keys`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-idempotency-keys) |
-
-## Entity Framework Core
-
-| Lesson | Branch |
-| --- | --- |
-| [EF Core Migrations the Right Way: Migration Bundles in CI/CD](https://dotnetacademy.dev/lesson/ef-core-migrations-the-right-way-migration-bundles-in-cicd/360) | [`efcore-migration-bundles`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore-migration-bundles) |
-| [EF Core 11: Indexing and Querying Nested Complex Types](https://dotnetacademy.dev/lesson/ef-core-11-indexing-and-querying-nested-complex-types/362) | [`efcore11-nested-complex-indexes`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-nested-complex-indexes) |
-| [PostgreSQL Connection Pooling in .NET: Preventing Connection Exhaustion with Npgsql and EF Core](https://dotnetacademy.dev/lesson/postgresql-connection-pooling-in-net-preventing-connection-exhaustion-with-npgsql-and-ef-core/363) | [`postgres-connection-pooling`](https://github.com/Fcakiroglu16/dotnetacademy/tree/postgres-connection-pooling) |
-| [EF Core 11 Migrations: Constraint-Free Relationships, Snapshot Conflicts and the dotnet-ef Config File](https://dotnetacademy.dev/lesson/ef-core-11-migrations-constraint-free-relationships-snapshot-conflicts-and-the-dotnet-ef-config-file/365) | [`efcore11-migrations-for-teams`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-migrations-for-teams) |
-| [SQLite Ordered Aggregation](https://dotnetacademy.dev/lesson/ef-core-11-ordered-string-aggregation-in-sqlite/483) | [`efcore11-sqlite-ordered-aggregation`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-sqlite-ordered-aggregation) |
-
-## Claude Code
-
-| Lesson | Branch |
-| --- | --- |
-| [Claude Code Permissions for .NET Projects: Allow, Ask and Deny](https://dotnetacademy.dev/lesson/claude-code-permissions-for-net-projects-allow-ask-and-deny/361) | [`claude-code-dotnet-permissions`](https://github.com/Fcakiroglu16/dotnetacademy/tree/claude-code-dotnet-permissions) |
-
-## Modular Monolith
-
-| Lesson | Branch |
-| --- | --- |
-| [Modular Monolith in ASP.NET Core with IHostingStartup: Choose Your Modules at Startup](https://dotnetacademy.dev/lesson/modular-monolith-in-aspnet-core-with-ihostingstartup-choose-your-modules-at-startup/364) | [`aspnet-modular-monolith`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-modular-monolith) |
-
-## Kubernetes Gateway API
-
-Branches are cumulative: each one builds on the one before it. Run `scripts/cluster-up.sh` (kind, Docker, Helm).
-
-| Lesson | Branch |
-| --- | --- |
-| [Kubernetes Gateway API Fundamentals: GatewayClass, Gateway, Routes and Status Conditions](https://dotnetacademy.dev/lesson/kubernetes-gateway-api-fundamentals-gatewayclass-gateway-routes-and-status-conditions/366) | [`gateway-api-fundamentals`](https://github.com/Fcakiroglu16/dotnetacademy/tree/gateway-api-fundamentals) |
-| [Gateway API with NGINX Gateway Fabric: Installation, Routing and NGINX Extensions](https://dotnetacademy.dev/lesson/gateway-api-with-nginx-gateway-fabric-installation-routing-and-nginx-extensions/367) | [`gateway-api-nginx-gateway-fabric`](https://github.com/Fcakiroglu16/dotnetacademy/tree/gateway-api-nginx-gateway-fabric) |
-| [Gateway API with Traefik: Running the Same Routes on a Second Implementation](https://dotnetacademy.dev/lesson/gateway-api-with-traefik-running-the-same-routes-on-a-second-implementation/368) | [`gateway-api-traefik`](https://github.com/Fcakiroglu16/dotnetacademy/tree/gateway-api-traefik) |
-| [HTTPRoute Matching and Filters: Headers, Query Parameters, Redirects, Rewrites and Mirroring](https://dotnetacademy.dev/lesson/httproute-matching-and-filters-headers-query-parameters-redirects-rewrites-and-mirroring/369) | [`gateway-api-httproute-matching`](https://github.com/Fcakiroglu16/dotnetacademy/tree/gateway-api-httproute-matching) |
-| [HTTPS with Gateway API and cert-manager: Automatic Certificates and HTTP to HTTPS Redirects](https://dotnetacademy.dev/lesson/https-with-gateway-api-and-cert-manager-automatic-certificates-and-http-to-https-redirects/370) | [`gateway-api-https-cert-manager`](https://github.com/Fcakiroglu16/dotnetacademy/tree/gateway-api-https-cert-manager) |
-| [Canary and Blue/Green Releases with Gateway API Traffic Weights](https://dotnetacademy.dev/lesson/canary-and-bluegreen-releases-with-gateway-api-traffic-weights/371) | [`gateway-api-traffic-splitting`](https://github.com/Fcakiroglu16/dotnetacademy/tree/gateway-api-traffic-splitting) |
-| [Sharing a Gateway Across Namespaces: ReferenceGrant and GRPCRoute for .NET gRPC](https://dotnetacademy.dev/lesson/sharing-a-gateway-across-namespaces-referencegrant-and-grpcroute-for-net-grpc/372) | [`gateway-api-referencegrant-grpcroute`](https://github.com/Fcakiroglu16/dotnetacademy/tree/gateway-api-referencegrant-grpcroute) |
-
-## Running a lesson
-
-```bash
-git clone https://github.com/Fcakiroglu16/dotnetacademy.git
-cd dotnetacademy
-git switch csharp15-union-types
-dotnet run --project src/UnionTypes.ConsoleApp
+var session = await host.InvokeMessageAndWaitAsync(new WatchSettlement(Guid.NewGuid(), SettledAfterChecks: 100));
+session = await session.PlayScheduledMessagesAsync(advanceBy: 45.Minutes());
 ```
 
-The EF Core lessons need Docker and the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) (the EF Core 11 lesson needs .NET 11). The C# 15 lessons need the [.NET 11 SDK](https://dotnet.microsoft.com/download/dotnet/11.0) (RC 2 or later).
+## Requirements
+
+- .NET 11 SDK (`global.json` pins `11.0.100`, rolls forward to newer feature bands)
+- No database, broker or Docker: the saga uses Wolverine's in-memory saga storage
+
+## Projects
+
+| Project | What it shows |
+| --- | --- |
+| `WolverineTime` | A settlement-watch saga with a 10-minute check and a 90-minute deadline, a host that registers a `FakeTimeProvider`, and a console run that advances the clock in windows |
+| `WolverineTime.Tests` | Five xUnit tests: windows play only what is due, the deadline fires at its exact time, a tie between deadline and check, and early settlement |
+
+## Run
+
+```bash
+dotnet run --project WolverineTime
+dotnet test
+```
