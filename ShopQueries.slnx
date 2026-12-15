@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ShopQueries/ShopQueries.csproj" />
+  <Project Path="ShopQueries.Tests/ShopQueries.Tests.csproj" />
+</Solution>
