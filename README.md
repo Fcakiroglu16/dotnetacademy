@@ -50,12 +50,14 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [PostgreSQL Connection Pooling in .NET: Preventing Connection Exhaustion with Npgsql and EF Core](https://dotnetacademy.dev/lesson/postgresql-connection-pooling-in-net-preventing-connection-exhaustion-with-npgsql-and-ef-core/363) | [`postgres-connection-pooling`](https://github.com/Fcakiroglu16/dotnetacademy/tree/postgres-connection-pooling) |
 | [EF Core 11 Migrations: Constraint-Free Relationships, Snapshot Conflicts and the dotnet-ef Config File](https://dotnetacademy.dev/lesson/ef-core-11-migrations-constraint-free-relationships-snapshot-conflicts-and-the-dotnet-ef-config-file/365) | [`efcore11-migrations-for-teams`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-migrations-for-teams) |
 | [SQLite Ordered Aggregation](https://dotnetacademy.dev/lesson/ef-core-11-ordered-string-aggregation-in-sqlite/483) | [`efcore11-sqlite-ordered-aggregation`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-sqlite-ordered-aggregation) |
+| [Fix N+1 Queries, Cartesian Explosion and In-Memory Filtering](https://dotnetacademy.dev/lesson/ef-core-11-fix-n1-queries-cartesian-explosion-and-in-memory-filtering/490) | [`efcore11-slow-query-fixes`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-slow-query-fixes) |
 
 ## Unit Testing in .NET
 
 | Lesson | Branch |
 | --- | --- |
 | [Wolverine 7: Testing Saga Timeouts by Advancing a Fake Clock](https://dotnetacademy.dev/lesson/wolverine-7-testing-saga-timeouts-by-advancing-a-fake-clock/487) | [`wolverine7-timeprovider-testing`](https://github.com/Fcakiroglu16/dotnetacademy/tree/wolverine7-timeprovider-testing) |
+| [Wolverine 7: Cancel and Reschedule Scheduled Messages](https://dotnetacademy.dev/lesson/wolverine-7-cancel-and-reschedule-scheduled-messages/489) | [`wolverine7-cancel-scheduled-messages`](https://github.com/Fcakiroglu16/dotnetacademy/tree/wolverine7-cancel-scheduled-messages) |
 
 ## Claude Code
 
