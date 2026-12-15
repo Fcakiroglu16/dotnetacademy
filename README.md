@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-[Wolverine 7: Cancel and Reschedule Scheduled Messages](LESSON_URL).
+[Wolverine 7: Cancel and Reschedule Scheduled Messages](https://dotnetacademy.dev/lesson/wolverine-7-cancel-and-reschedule-scheduled-messages/489).
 
 ```csharp
 var tag = new DeliveryOptions { GroupId = BookingGroups.For(booking) };
