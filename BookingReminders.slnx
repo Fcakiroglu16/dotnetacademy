@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BookingReminders/BookingReminders.csproj" />
+  <Project Path="BookingReminders.Tests/BookingReminders.Tests.csproj" />
+</Solution>
