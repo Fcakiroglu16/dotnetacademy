@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-[EF Core 11: Fix N+1 Queries, Cartesian Explosion and In-Memory Filtering](LESSON_URL).
+[EF Core 11: Fix N+1 Queries, Cartesian Explosion and In-Memory Filtering](https://dotnetacademy.dev/lesson/ef-core-11-fix-n1-queries-cartesian-explosion-and-in-memory-filtering/490).
 
 ```csharp
 db.Orders
