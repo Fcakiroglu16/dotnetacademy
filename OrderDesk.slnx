@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="OrderDesk.Tests/OrderDesk.Tests.csproj" />
+  <Project Path="OrderDesk/OrderDesk.csproj" />
+</Solution>

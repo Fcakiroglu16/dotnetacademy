@@ -1,0 +1,99 @@
+@implements IDisposable
+@inject IOrderService Orders
+@inject PersistentComponentState ApplicationState
+@inject ILogger<OrderLinesEditor> Logger
+
+@if (lines is null)
+{
+    <p>Loading order lines...</p>
+}
+else
+{
+    <table class="order-lines">
+        <thead>
+            <tr><th>Item</th><th>Qty</th><th>Amount</th><th></th></tr>
+        </thead>
+        <tbody>
+            @foreach (var line in lines)
+            {
+                <tr @key="line.LineId" data-line="@line.LineId">
+                    <td>@line.Description</td>
+                    <td>
+                        <input type="number" min="1" value="@line.Quantity"
+                               @onchange="e => UpdateQuantityAsync(line, e)" />
+                    </td>
+                    <td class="amount">@Money(line.Quantity * line.UnitPrice)</td>
+                    <td><button @onclick="() => RemoveAsync(line)">Remove</button></td>
+                </tr>
+            }
+        </tbody>
+        <tfoot>
+            <tr><th colspan="2">Total</th><th class="total">@Money(Total)</th><th></th></tr>
+        </tfoot>
+    </table>
+
+    @if (error is not null)
+    {
+        <p class="error" role="alert">@error</p>
+    }
+}
+
+@code {
+    [Parameter, EditorRequired]
+    public int OrderId { get; set; }
+
+    private List<OrderLineDto>? lines;
+    private string? error;
+    private PersistingComponentStateSubscription persisting;
+
+    private string StateKey => $"order-lines-{OrderId}";
+
+    private decimal Total => lines?.Sum(l => l.Quantity * l.UnitPrice) ?? 0m;
+
+    protected override async Task OnInitializedAsync()
+    {
+        // While prerendering: write the lines into the page (<persist-component-state /> emits them).
+        persisting = ApplicationState.RegisterOnPersisting(() =>
+        {
+            ApplicationState.PersistAsJson(StateKey, lines);
+            return Task.CompletedTask;
+        });
+
+        // When the circuit starts: take the prerendered lines back instead of querying again.
+        if (ApplicationState.TryTakeFromJson<List<OrderLineDto>>(StateKey, out var restored) && restored is not null)
+        {
+            Logger.LogInformation("Order {OrderId}: restored {Count} lines from the prerendered page ({Renderer})",
+                OrderId, restored.Count, RendererInfo.Name);
+            lines = restored;
+            return;
+        }
+
+        lines = await Orders.GetLinesAsync(OrderId);
+        Logger.LogInformation("Order {OrderId}: loaded {Count} lines from the service ({Renderer})",
+            OrderId, lines.Count, RendererInfo.Name);
+    }
+
+    private async Task UpdateQuantityAsync(OrderLineDto line, ChangeEventArgs e)
+    {
+        error = null;
+        if (!int.TryParse(e.Value?.ToString(), out var quantity) || quantity < 1)
+        {
+            error = "Quantity must be a whole number of 1 or more.";
+            return;
+        }
+
+        await Orders.UpdateQuantityAsync(OrderId, line.LineId, quantity);
+        line.Quantity = quantity;
+    }
+
+    private async Task RemoveAsync(OrderLineDto line)
+    {
+        error = null;
+        await Orders.RemoveLineAsync(OrderId, line.LineId);
+        lines!.Remove(line);
+    }
+
+    private static string Money(decimal amount) => amount.ToString("0.00", CultureInfo.InvariantCulture);
+
+    public void Dispose() => persisting.Dispose();
+}

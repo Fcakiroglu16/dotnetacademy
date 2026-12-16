@@ -1,0 +1,7 @@
+body { font-family: system-ui, sans-serif; margin: 2rem; color: #1f2933; }
+.order-lines { border-collapse: collapse; min-width: 32rem; }
+.order-lines th, .order-lines td { padding: .4rem .6rem; border-bottom: 1px solid #d9e2ec; text-align: left; }
+.order-lines input { width: 4rem; }
+.amount, .total { text-align: right; }
+.badge { padding: .1rem .5rem; border-radius: 1rem; background: #e3f8ff; font-size: .8rem; }
+.error { color: #b42318; }

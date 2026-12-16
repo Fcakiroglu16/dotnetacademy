@@ -1,0 +1,7 @@
+@* A read-only piece written as a component and rendered as plain HTML (render-mode="Static"). *@
+<span class="badge badge-@Status.ToLowerInvariant()">@Status</span>
+
+@code {
+    [Parameter, EditorRequired]
+    public string Status { get; set; } = "";
+}

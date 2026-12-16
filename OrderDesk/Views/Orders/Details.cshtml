@@ -1,0 +1,17 @@
+@model OrderDetailsViewModel
+@{
+    ViewData["Title"] = $"Order {Model.OrderNumber}";
+}
+
+<h1>Order @Model.OrderNumber</h1>
+<p class="customer">Customer: @Model.Customer
+    <component type="typeof(OrderStatusBadge)" render-mode="Static" param-Status="@("Open")" />
+</p>
+
+@* The only Blazor piece on the page: the order lines editor. *@
+<component type="typeof(OrderLinesEditor)" render-mode="ServerPrerendered" param-OrderId="Model.OrderId" />
+
+<section class="notes">
+    <h2>Notes</h2>
+    <p>@Model.Notes</p>
+</section>
