@@ -97,6 +97,12 @@ Branches are cumulative: each one builds on the one before it. Run `scripts/clus
 | --- | --- |
 | [IDecisionClient in .NET: Probability-Scored Ticket Triage You Can Unit Test](https://dotnetacademy.dev/lesson/idecisionclient-in-net-probability-scored-ticket-triage-you-can-unit-test/491) | [`meai-decision-client`](https://github.com/Fcakiroglu16/dotnetacademy/tree/meai-decision-client) |
 
+## Microsoft Agent Framework
+
+| Lesson | Branch |
+| --- | --- |
+| [A2A Agent](https://dotnetacademy.dev/lesson/a2a-agent-in-microsoft-agent-framework-call-remote-agents/493) | [`maf-a2a-agent`](https://github.com/Fcakiroglu16/dotnetacademy/tree/maf-a2a-agent) |
+
 ## Running a lesson
 
 ```bash
