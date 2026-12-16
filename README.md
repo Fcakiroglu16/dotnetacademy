@@ -85,6 +85,18 @@ Branches are cumulative: each one builds on the one before it. Run `scripts/clus
 | [Canary and Blue/Green Releases with Gateway API Traffic Weights](https://dotnetacademy.dev/lesson/canary-and-bluegreen-releases-with-gateway-api-traffic-weights/371) | [`gateway-api-traffic-splitting`](https://github.com/Fcakiroglu16/dotnetacademy/tree/gateway-api-traffic-splitting) |
 | [Sharing a Gateway Across Namespaces: ReferenceGrant and GRPCRoute for .NET gRPC](https://dotnetacademy.dev/lesson/sharing-a-gateway-across-namespaces-referencegrant-and-grpcroute-for-net-grpc/372) | [`gateway-api-referencegrant-grpcroute`](https://github.com/Fcakiroglu16/dotnetacademy/tree/gateway-api-referencegrant-grpcroute) |
 
+## Blazor
+
+| Lesson | Branch |
+| --- | --- |
+| [Add Blazor to an Existing ASP.NET Core MVC App One Component at a Time](https://dotnetacademy.dev/lesson/add-blazor-to-an-existing-aspnet-core-mvc-app-one-component-at-a-time/492) | [`aspnet-mvc-blazor-components`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-mvc-blazor-components) |
+
+## Microsoft.Extensions.AI
+
+| Lesson | Branch |
+| --- | --- |
+| [IDecisionClient in .NET: Probability-Scored Ticket Triage You Can Unit Test](https://dotnetacademy.dev/lesson/idecisionclient-in-net-probability-scored-ticket-triage-you-can-unit-test/491) | [`meai-decision-client`](https://github.com/Fcakiroglu16/dotnetacademy/tree/meai-decision-client) |
+
 ## Running a lesson
 
 ```bash
