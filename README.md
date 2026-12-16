@@ -2,7 +2,7 @@
 
 ![cover](cover.png)
 
-Sample for the dotnetacademy.dev lesson (link below once published).
+Lesson: [Microsoft Agent Framework Workflows: Allowed Hosts for HTTP Calls](https://dotnetacademy.dev/lesson/microsoft-agent-framework-workflows-allowed-hosts-for-http-calls/494)
 
 A declarative workflow can call HTTP APIs with `HttpRequestAction`. `DefaultHttpRequestHandler` takes the
 list of hosts the workflow is allowed to reach; anything else fails before a request is sent.
