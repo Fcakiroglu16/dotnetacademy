@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-[IDecisionClient in .NET: Probability-Scored Ticket Triage You Can Unit Test](LESSON_URL).
+[IDecisionClient in .NET: Probability-Scored Ticket Triage You Can Unit Test](https://dotnetacademy.dev/lesson/idecisionclient-in-net-probability-scored-ticket-triage-you-can-unit-test/491).
 
 ```csharp
 var definition = DecisionDefinition<TicketDecision>.Create(builder =>
