@@ -102,6 +102,7 @@ Branches are cumulative: each one builds on the one before it. Run `scripts/clus
 | Lesson | Branch |
 | --- | --- |
 | [A2A Agent](https://dotnetacademy.dev/lesson/a2a-agent-in-microsoft-agent-framework-call-remote-agents/493) | [`maf-a2a-agent`](https://github.com/Fcakiroglu16/dotnetacademy/tree/maf-a2a-agent) |
+| [Workflow HTTP Allowed Hosts](https://dotnetacademy.dev/lesson/microsoft-agent-framework-workflows-allowed-hosts-for-http-calls/494) | [`maf-declarative-workflow-http-allowlist`](https://github.com/Fcakiroglu16/dotnetacademy/tree/maf-declarative-workflow-http-allowlist) |
 
 ## Running a lesson
 
