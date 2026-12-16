@@ -1,0 +1,30 @@
+kind: Workflow
+trigger:
+
+  kind: OnConversationStart
+  id: stock_check
+  actions:
+
+    # Call the inventory API. The parsed JSON lands in Local.Stock and the body
+    # is also added to the conversation so the agent below can read it.
+    - kind: HttpRequestAction
+      id: fetch_stock
+      conversationId: =System.ConversationId
+      method: GET
+      url: http://localhost:5218/stock/KB-104
+      response: Local.Stock
+
+    - kind: SendMessage
+      id: show_stock
+      message: "Fetched: sku={Local.Stock.sku}, inStock={Local.Stock.inStock}"
+
+    - kind: InvokeAzureAgent
+      id: answer_user
+      conversationId: =System.ConversationId
+      agent:
+        name: StockAgent
+      input:
+        messages: =UserMessage("Can I order 5 units of KB-104 today? Answer in one sentence from the JSON in this conversation.")
+      output:
+        autoSend: true
+        messages: Local.Answer
