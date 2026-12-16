@@ -2,7 +2,7 @@
 
 ![cover](cover.png)
 
-Sample for the dotnetacademy.dev lesson (link below once published).
+Lesson: [A2A Agent in Microsoft Agent Framework: Call Remote Agents](https://dotnetacademy.dev/lesson/a2a-agent-in-microsoft-agent-framework-call-remote-agents/493)
 
 `Microsoft.Agents.AI.A2A` turns any A2A-compliant remote agent into a regular `AIAgent`.
 This sample starts a small "remote" contract-review agent on `http://localhost:5217`, then discovers it
