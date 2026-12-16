@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-[Add Blazor to an Existing ASP.NET Core MVC App One Component at a Time](LESSON_URL).
+[Add Blazor to an Existing ASP.NET Core MVC App One Component at a Time](https://dotnetacademy.dev/lesson/add-blazor-to-an-existing-aspnet-core-mvc-app-one-component-at-a-time/492).
 
 ```cshtml
 @* Views/Orders/Details.cshtml: an ordinary MVC view hosting one interactive component *@
