@@ -52,6 +52,7 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [EF Core 11 Migrations: Constraint-Free Relationships, Snapshot Conflicts and the dotnet-ef Config File](https://dotnetacademy.dev/lesson/ef-core-11-migrations-constraint-free-relationships-snapshot-conflicts-and-the-dotnet-ef-config-file/365) | [`efcore11-migrations-for-teams`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-migrations-for-teams) |
 | [SQLite Ordered Aggregation](https://dotnetacademy.dev/lesson/ef-core-11-ordered-string-aggregation-in-sqlite/483) | [`efcore11-sqlite-ordered-aggregation`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-sqlite-ordered-aggregation) |
 | [Fix N+1 Queries, Cartesian Explosion and In-Memory Filtering](https://dotnetacademy.dev/lesson/ef-core-11-fix-n1-queries-cartesian-explosion-and-in-memory-filtering/490) | [`efcore11-slow-query-fixes`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-slow-query-fixes) |
+| [EF Core SaveChanges vs Explicit Transactions: When One Save Is Enough](https://dotnetacademy.dev/lesson/ef-core-savechanges-vs-explicit-transactions-when-one-save-is-enough/496) | [`efcore-savechanges-transactions`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore-savechanges-transactions) |
 
 ## Unit Testing in .NET
 
