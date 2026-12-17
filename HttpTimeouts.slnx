@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HttpTimeouts/HttpTimeouts.csproj" />
+  <Project Path="HttpTimeouts.Tests/HttpTimeouts.Tests.csproj" />
+</Solution>
