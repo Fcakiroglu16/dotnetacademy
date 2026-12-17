@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="StockOrders/StockOrders.csproj" />
+  <Project Path="StockOrders.Tests/StockOrders.Tests.csproj" />
+</Solution>
