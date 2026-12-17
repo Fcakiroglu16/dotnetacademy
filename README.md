@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-[EF Core SaveChanges vs Explicit Transactions: When One Save Is Enough](LESSON_URL).
+[EF Core SaveChanges vs Explicit Transactions: When One Save Is Enough](https://dotnetacademy.dev/lesson/ef-core-savechanges-vs-explicit-transactions-when-one-save-is-enough/496).
 
 ```csharp
 // One SaveChangesAsync: EF Core applies every tracked change in one transaction.
