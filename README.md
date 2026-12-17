@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-[HttpClient Timeouts in .NET: Connect, Body and Resilience Deadlines](LESSON_URL).
+[HttpClient Timeouts in .NET: Connect, Body and Resilience Deadlines](https://dotnetacademy.dev/lesson/httpclient-timeouts-in-net-connect-body-and-resilience-deadlines/495).
 
 ```csharp
 var handler = new SocketsHttpHandler
