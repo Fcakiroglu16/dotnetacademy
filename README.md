@@ -34,6 +34,8 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [OpenAPI Response Media Types](https://dotnetacademy.dev/lesson/aspnet-core-11-openapi-documents-multiple-response-media-types/482) | [`aspnet11-openapi-response-media-types`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet11-openapi-response-media-types) |
 | [PDB Path in the PE Debug Directory](https://dotnetacademy.dev/lesson/the-pdb-path-inside-your-release-dll-read-the-pe-debug-directory-and-hide-it/488) | [`dotnet-pe-debug-directory`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet-pe-debug-directory) |
 | [HttpClient Timeouts: Connect, Body and Resilience Deadlines](https://dotnetacademy.dev/lesson/httpclient-timeouts-in-net-connect-body-and-resilience-deadlines/495) | [`httpclient-timeouts-resilience`](https://github.com/Fcakiroglu16/dotnetacademy/tree/httpclient-timeouts-resilience) |
+| [OpenAPI 3.2: QUERY, SSE Item Schemas and Deprecation](https://dotnetacademy.dev/lesson/aspnet-core-11-openapi-32-query-sse-item-schemas-and-deprecation/497) | [`aspnet11-openapi-32`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet11-openapi-32) |
+| [Sandboxed WebAssembly Plugins with WasmEngine](https://dotnetacademy.dev/lesson/run-sandboxed-webassembly-plugins-in-net-with-wasmengine/498) | [`wasm-plugins-wasmengine`](https://github.com/Fcakiroglu16/dotnetacademy/tree/wasm-plugins-wasmengine) |
 
 ## ASP.NET Core Security
 
