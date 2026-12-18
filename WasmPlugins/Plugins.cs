@@ -19,7 +19,7 @@ static class Plugins
         (module (func (export "discount_percent") (result i32) (loop $l (br $l)) (i32.const 0)))
         """;
 
-    // Tries to grow its memory by 1000 pages (64 MiB).
+    // Tries to grow its memory by 1000 pages of 64 KiB (about 62 MiB).
     public const string MemoryHog = """
         (module (memory 1)
           (func (export "discount_percent") (result i32) (memory.grow (i32.const 1000))))
