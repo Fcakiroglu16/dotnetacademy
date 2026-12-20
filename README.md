@@ -2,7 +2,7 @@
 
 ![cover](cover.png)
 
-Lesson: _link added after publishing_
+Lesson: [Ban Risky APIs at Build Time with BannedApiAnalyzers in .NET](https://dotnetacademy.dev/lesson/ban-risky-apis-at-build-time-with-bannedapianalyzers-in-net/499)
 
 A banned API list turns a code-review comment into a build error. `BannedSymbols.txt` names each API and the replacement, and `Microsoft.CodeAnalysis.BannedApiAnalyzers` reports every use as `RS0030`:
 
