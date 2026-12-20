@@ -2,7 +2,7 @@
 
 ![cover](cover.png)
 
-Lesson: _link added after publishing_
+Lesson: [Output Caching in ASP.NET Core: Evict Stale Responses by Tag](https://dotnetacademy.dev/lesson/output-caching-in-aspnet-core-evict-stale-responses-by-tag/500)
 
 Output caching stores the response, not your data, so a cached GET keeps serving the old value after a write. Tag the cached responses and evict the tag on the write path:
 
