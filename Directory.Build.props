@@ -1,0 +1,13 @@
+<Project>
+  <PropertyGroup>
+    <!-- Turn on the recommended rule set of the .NET 11 analyzers, pinned to 11.0. -->
+    <AnalysisLevel>11.0-recommended</AnalysisLevel>
+    <!-- A banned API is a build error, not a hint. -->
+    <WarningsAsErrors>$(WarningsAsErrors);RS0030</WarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.BannedApiAnalyzers" Version="5.6.0" PrivateAssets="all" />
+    <AdditionalFiles Include="$(MSBuildThisFileDirectory)BannedSymbols.txt" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,3 @@
+P:System.DateTime.Now;Use TimeProvider.GetUtcNow() so the time is UTC and can be faked in tests.
+M:System.Net.Http.HttpClient.#ctor;Inject a typed client from IHttpClientFactory instead.
+P:System.Threading.Tasks.Task`1.Result;Await the task instead of blocking a thread on it.
