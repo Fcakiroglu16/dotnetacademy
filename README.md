@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-Keep Staging Out of Search: Environment-Aware robots.txt and X-Robots-Tag in ASP.NET Core (link added after publishing).
+[Keep Staging Out of Search: Environment-Aware robots.txt and X-Robots-Tag in ASP.NET Core](https://dotnetacademy.dev/lesson/keep-staging-out-of-search-environment-aware-robotstxt-and-x-robots-tag-in-aspnet-core/501).
 
 ```csharp
 // Non-production: every response, static files included, says "noindex".
