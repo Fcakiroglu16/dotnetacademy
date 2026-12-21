@@ -1,5 +1,7 @@
 # Keep Staging Out of Search: Environment-Aware robots.txt and X-Robots-Tag in ASP.NET Core
 
+![cover](cover.png)
+
 Source code for the dotnetacademy.dev lesson
 Keep Staging Out of Search: Environment-Aware robots.txt and X-Robots-Tag in ASP.NET Core (link added after publishing).
 
