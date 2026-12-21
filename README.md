@@ -37,6 +37,7 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [OpenAPI 3.2: QUERY, SSE Item Schemas and Deprecation](https://dotnetacademy.dev/lesson/aspnet-core-11-openapi-32-query-sse-item-schemas-and-deprecation/497) | [`aspnet11-openapi-32`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet11-openapi-32) |
 | [Sandboxed WebAssembly Plugins with WasmEngine](https://dotnetacademy.dev/lesson/run-sandboxed-webassembly-plugins-in-net-with-wasmengine/498) | [`wasm-plugins-wasmengine`](https://github.com/Fcakiroglu16/dotnetacademy/tree/wasm-plugins-wasmengine) |
 | [Output Caching: Evict Stale Responses by Tag](https://dotnetacademy.dev/lesson/output-caching-in-aspnet-core-evict-stale-responses-by-tag/500) | [`aspnet-output-cache-tags`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-output-cache-tags) |
+| [Environment-Aware robots.txt and X-Robots-Tag](https://dotnetacademy.dev/lesson/keep-staging-out-of-search-environment-aware-robotstxt-and-x-robots-tag-in-aspnet-core/501) | [`aspnet-robots-by-environment`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-robots-by-environment) |
 
 ## ASP.NET Core Security
 
@@ -44,6 +45,7 @@ Each lesson lives on its own branch. `main` only holds this index.
 | --- | --- |
 | [Securing an ASP.NET Core MCP Server with JWT Bearer Tokens](https://dotnetacademy.dev/lesson/securing-an-aspnet-core-mcp-server-with-jwt-bearer-tokens/485) | [`mcp-server-jwt-bearer`](https://github.com/Fcakiroglu16/dotnetacademy/tree/mcp-server-jwt-bearer) |
 | [Idempotent POST Endpoints in ASP.NET Core with Idempotency Keys](https://dotnetacademy.dev/lesson/idempotent-post-endpoints-in-aspnet-core-with-idempotency-keys/486) | [`aspnet-idempotency-keys`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-idempotency-keys) |
+| [Verify Webhook Signatures: HMAC, Replay Window and Deduplication](https://dotnetacademy.dev/lesson/verify-webhook-signatures-in-aspnet-core-hmac-replay-window-and-deduplication/502) | [`aspnet-webhook-signatures`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-webhook-signatures) |
 
 ## Clean Code
 
