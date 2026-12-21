@@ -1,5 +1,7 @@
 # Verify Webhook Signatures in ASP.NET Core: HMAC, Replay Window and Deduplication
 
+![cover](cover.png)
+
 Source code for the dotnetacademy.dev lesson
 Verify Webhook Signatures in ASP.NET Core: HMAC, Replay Window and Deduplication (link added after publishing).
 
