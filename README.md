@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-Verify Webhook Signatures in ASP.NET Core: HMAC, Replay Window and Deduplication (link added after publishing).
+[Verify Webhook Signatures in ASP.NET Core: HMAC, Replay Window and Deduplication](https://dotnetacademy.dev/lesson/verify-webhook-signatures-in-aspnet-core-hmac-replay-window-and-deduplication/502).
 
 ```csharp
 app.MapPost("/webhooks/payments", (WebhookMessage message, Fulfilment fulfilment) =>
