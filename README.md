@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-[ASP.NET Core 11 Async Validation: Database Checks Before Your Minimal API Runs](https://dotnetacademy.dev) (link updated when published).
+[ASP.NET Core 11 Async Validation: Database Checks Before Your Minimal API Runs](https://dotnetacademy.dev/lesson/aspnet-core-11-async-validation-database-checks-before-your-minimal-api-runs/503).
 
 ```csharp
 public sealed class NotBookedYetAttribute : AsyncValidationAttribute
