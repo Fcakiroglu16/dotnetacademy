@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-[Hot Chocolate 16 Opt-In Features: Ship GraphQL Fields Before They Are Stable](https://dotnetacademy.dev) (link updated when published).
+[Hot Chocolate 16 Opt-In Features: Ship GraphQL Fields Before They Are Stable](https://dotnetacademy.dev/lesson/hot-chocolate-16-opt-in-features-ship-graphql-fields-before-they-are-stable/504).
 
 ```csharp
 public sealed class Book
