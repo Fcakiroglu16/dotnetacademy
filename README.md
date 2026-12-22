@@ -38,6 +38,8 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [Sandboxed WebAssembly Plugins with WasmEngine](https://dotnetacademy.dev/lesson/run-sandboxed-webassembly-plugins-in-net-with-wasmengine/498) | [`wasm-plugins-wasmengine`](https://github.com/Fcakiroglu16/dotnetacademy/tree/wasm-plugins-wasmengine) |
 | [Output Caching: Evict Stale Responses by Tag](https://dotnetacademy.dev/lesson/output-caching-in-aspnet-core-evict-stale-responses-by-tag/500) | [`aspnet-output-cache-tags`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-output-cache-tags) |
 | [Environment-Aware robots.txt and X-Robots-Tag](https://dotnetacademy.dev/lesson/keep-staging-out-of-search-environment-aware-robotstxt-and-x-robots-tag-in-aspnet-core/501) | [`aspnet-robots-by-environment`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-robots-by-environment) |
+| [Async Validation in Minimal APIs](https://dotnetacademy.dev/lesson/aspnet-core-11-async-validation-database-checks-before-your-minimal-api-runs/503) | [`aspnet11-async-validation`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet11-async-validation) |
+| [Hot Chocolate 16 Opt-In Features](https://dotnetacademy.dev/lesson/hot-chocolate-16-opt-in-features-ship-graphql-fields-before-they-are-stable/504) | [`hotchocolate16-opt-in-features`](https://github.com/Fcakiroglu16/dotnetacademy/tree/hotchocolate16-opt-in-features) |
 
 ## ASP.NET Core Security
 
