@@ -17,6 +17,12 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [Memory Safety Preview](https://dotnetacademy.dev/lesson/c-15-memory-safety-preview-and-unsafe-call-sites/471) | [`csharp15-memory-safety-preview`](https://github.com/Fcakiroglu16/dotnetacademy/tree/csharp15-memory-safety-preview) |
 | [Union Types in Marten 10](https://dotnetacademy.dev/lesson/c-15-union-types-in-marten-10-linq-queries-and-events/484) | [`marten10-union-types`](https://github.com/Fcakiroglu16/dotnetacademy/tree/marten10-union-types) |
 
+## C#
+
+| Lesson | Branch |
+| --- | --- |
+| [A New string Overload Can Hijack JsonNode Calls](https://dotnetacademy.dev/lesson/c-overload-resolution-a-new-string-overload-can-hijack-jsonnode-calls/506) | [`csharp-string-overload-trap`](https://github.com/Fcakiroglu16/dotnetacademy/tree/csharp-string-overload-trap) |
+
 ## .NET 11 and ASP.NET Core 11
 
 | Lesson | Branch |
@@ -66,6 +72,7 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [SQLite Ordered Aggregation](https://dotnetacademy.dev/lesson/ef-core-11-ordered-string-aggregation-in-sqlite/483) | [`efcore11-sqlite-ordered-aggregation`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-sqlite-ordered-aggregation) |
 | [Fix N+1 Queries, Cartesian Explosion and In-Memory Filtering](https://dotnetacademy.dev/lesson/ef-core-11-fix-n1-queries-cartesian-explosion-and-in-memory-filtering/490) | [`efcore11-slow-query-fixes`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-slow-query-fixes) |
 | [EF Core SaveChanges vs Explicit Transactions: When One Save Is Enough](https://dotnetacademy.dev/lesson/ef-core-savechanges-vs-explicit-transactions-when-one-save-is-enough/496) | [`efcore-savechanges-transactions`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore-savechanges-transactions) |
+| [EF Core Audit Interceptors Miss ExecuteUpdate: Stamp Bulk Updates Too](https://dotnetacademy.dev/lesson/ef-core-audit-interceptors-miss-executeupdate-stamp-bulk-updates-too/505) | [`efcore11-audit-interceptor`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-audit-interceptor) |
 
 ## Unit Testing in .NET
 
