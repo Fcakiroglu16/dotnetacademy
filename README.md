@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-C# Overload Resolution: A New string Overload Can Hijack JsonNode Calls (link added after publishing).
+[C# Overload Resolution: A New string Overload Can Hijack JsonNode Calls](https://dotnetacademy.dev/lesson/c-overload-resolution-a-new-string-overload-can-hijack-jsonnode-calls/506).
 
 ```csharp
 public static string Evaluate(JsonNode? node) => EvaluatorV1.Describe(node);
