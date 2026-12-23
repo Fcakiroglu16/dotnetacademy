@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-EF Core Audit Interceptors Miss ExecuteUpdate: Stamp Bulk Updates Too (link added after publishing).
+[EF Core Audit Interceptors Miss ExecuteUpdate: Stamp Bulk Updates Too](https://dotnetacademy.dev/lesson/ef-core-audit-interceptors-miss-executeupdate-stamp-bulk-updates-too/505).
 
 ```csharp
 // SaveChangesInterceptor: stamps rows that go through SaveChanges.
