@@ -46,6 +46,8 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [Environment-Aware robots.txt and X-Robots-Tag](https://dotnetacademy.dev/lesson/keep-staging-out-of-search-environment-aware-robotstxt-and-x-robots-tag-in-aspnet-core/501) | [`aspnet-robots-by-environment`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-robots-by-environment) |
 | [Async Validation in Minimal APIs](https://dotnetacademy.dev/lesson/aspnet-core-11-async-validation-database-checks-before-your-minimal-api-runs/503) | [`aspnet11-async-validation`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet11-async-validation) |
 | [Hot Chocolate 16 Opt-In Features](https://dotnetacademy.dev/lesson/hot-chocolate-16-opt-in-features-ship-graphql-fields-before-they-are-stable/504) | [`hotchocolate16-opt-in-features`](https://github.com/Fcakiroglu16/dotnetacademy/tree/hotchocolate16-opt-in-features) |
+| [Cancellation: Stop Work When the Client Hangs Up](https://dotnetacademy.dev/lesson/cancellation-in-aspnet-core-stop-work-when-the-client-hangs-up/507) | [`aspnet-request-aborted`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-request-aborted) |
+| [Traces Across Background Work: ActivityContext and ActivityLink](https://dotnetacademy.dev/lesson/traces-across-background-work-activitycontext-and-activitylink-in-net/508) | [`otel-activitylink-background-work`](https://github.com/Fcakiroglu16/dotnetacademy/tree/otel-activitylink-background-work) |
 
 ## ASP.NET Core Security
 
