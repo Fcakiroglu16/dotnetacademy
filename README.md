@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-[Traces Across Background Work: ActivityContext and ActivityLink](LESSON_URL).
+[Traces Across Background Work: ActivityContext and ActivityLink](https://dotnetacademy.dev/lesson/traces-across-background-work-activitycontext-and-activitylink-in-net/508).
 
 ```csharp
 // The queue message carries the request's W3C traceparent.
