@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-[When the Client Hangs Up: Cancellation in ASP.NET Core](LESSON_URL).
+[When the Client Hangs Up: Cancellation in ASP.NET Core](https://dotnetacademy.dev/lesson/cancellation-in-aspnet-core-stop-work-when-the-client-hangs-up/507).
 
 ```csharp
 // A CancellationToken parameter is bound to HttpContext.RequestAborted.
