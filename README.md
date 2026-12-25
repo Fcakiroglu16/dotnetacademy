@@ -48,6 +48,7 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [Hot Chocolate 16 Opt-In Features](https://dotnetacademy.dev/lesson/hot-chocolate-16-opt-in-features-ship-graphql-fields-before-they-are-stable/504) | [`hotchocolate16-opt-in-features`](https://github.com/Fcakiroglu16/dotnetacademy/tree/hotchocolate16-opt-in-features) |
 | [Cancellation: Stop Work When the Client Hangs Up](https://dotnetacademy.dev/lesson/cancellation-in-aspnet-core-stop-work-when-the-client-hangs-up/507) | [`aspnet-request-aborted`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-request-aborted) |
 | [Traces Across Background Work: ActivityContext and ActivityLink](https://dotnetacademy.dev/lesson/traces-across-background-work-activitycontext-and-activitylink-in-net/508) | [`otel-activitylink-background-work`](https://github.com/Fcakiroglu16/dotnetacademy/tree/otel-activitylink-background-work) |
+| [Request Decompression: Accept gzip and zstd Uploads](https://dotnetacademy.dev/lesson/aspnet-core-11-request-decompression-accept-gzip-and-zstd-uploads/510) | [`aspnet11-request-decompression`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet11-request-decompression) |
 
 ## ASP.NET Core Security
 
@@ -75,6 +76,7 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [Fix N+1 Queries, Cartesian Explosion and In-Memory Filtering](https://dotnetacademy.dev/lesson/ef-core-11-fix-n1-queries-cartesian-explosion-and-in-memory-filtering/490) | [`efcore11-slow-query-fixes`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-slow-query-fixes) |
 | [EF Core SaveChanges vs Explicit Transactions: When One Save Is Enough](https://dotnetacademy.dev/lesson/ef-core-savechanges-vs-explicit-transactions-when-one-save-is-enough/496) | [`efcore-savechanges-transactions`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore-savechanges-transactions) |
 | [EF Core Audit Interceptors Miss ExecuteUpdate: Stamp Bulk Updates Too](https://dotnetacademy.dev/lesson/ef-core-audit-interceptors-miss-executeupdate-stamp-bulk-updates-too/505) | [`efcore11-audit-interceptor`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-audit-interceptor) |
+| [EF Core Slow Query Logging: Time the Whole Data Reader](https://dotnetacademy.dev/lesson/ef-core-slow-query-logging-time-the-whole-data-reader/509) | [`efcore11-slow-query-timing`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-slow-query-timing) |
 
 ## Unit Testing in .NET
 
