@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-[ASP.NET Core 11 Request Decompression: Accept gzip and zstd Uploads](LESSON_URL).
+[ASP.NET Core 11 Request Decompression: Accept gzip and zstd Uploads](https://dotnetacademy.dev/lesson/aspnet-core-11-request-decompression-accept-gzip-and-zstd-uploads/510).
 
 ```csharp
 builder.WebHost.ConfigureKestrel(k => k.Limits.MaxRequestBodySize = 64 * 1024);
