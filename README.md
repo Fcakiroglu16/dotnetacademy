@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-[EF Core Slow Query Logging: Time the Whole Data Reader](LESSON_URL).
+[EF Core Slow Query Logging: Time the Whole Data Reader](https://dotnetacademy.dev/lesson/ef-core-slow-query-logging-time-the-whole-data-reader/509).
 
 ```csharp
 private void StartClock(DbCommand command, CommandExecutedEventData eventData)
