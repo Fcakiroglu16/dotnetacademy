@@ -77,6 +77,8 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [EF Core SaveChanges vs Explicit Transactions: When One Save Is Enough](https://dotnetacademy.dev/lesson/ef-core-savechanges-vs-explicit-transactions-when-one-save-is-enough/496) | [`efcore-savechanges-transactions`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore-savechanges-transactions) |
 | [EF Core Audit Interceptors Miss ExecuteUpdate: Stamp Bulk Updates Too](https://dotnetacademy.dev/lesson/ef-core-audit-interceptors-miss-executeupdate-stamp-bulk-updates-too/505) | [`efcore11-audit-interceptor`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-audit-interceptor) |
 | [EF Core Slow Query Logging: Time the Whole Data Reader](https://dotnetacademy.dev/lesson/ef-core-slow-query-logging-time-the-whole-data-reader/509) | [`efcore11-slow-query-timing`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore11-slow-query-timing) |
+| [EF Core Optimistic Concurrency: Stop Lost Updates with Tokens and ExecuteUpdate](https://dotnetacademy.dev/lesson/ef-core-optimistic-concurrency-stop-lost-updates-with-tokens-and-executeupdate/511) | [`efcore-optimistic-concurrency`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore-optimistic-concurrency) |
+| [Keyset Pagination in EF Core: Fast Deep Pages with a Cursor](https://dotnetacademy.dev/lesson/keyset-pagination-in-ef-core-fast-deep-pages-with-a-cursor/512) | [`efcore-keyset-pagination`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore-keyset-pagination) |
 
 ## Unit Testing in .NET
 
