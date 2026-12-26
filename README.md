@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-[Keyset Pagination in EF Core: Fast Deep Pages with a Cursor](LESSON_URL).
+[Keyset Pagination in EF Core: Fast Deep Pages with a Cursor](https://dotnetacademy.dev/lesson/keyset-pagination-in-ef-core-fast-deep-pages-with-a-cursor/512).
 
 ```csharp
 // Keyset paging: start right after the last row the client saw.
