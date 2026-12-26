@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-[EF Core Optimistic Concurrency: Stop Lost Updates with Tokens and ExecuteUpdate](LESSON_URL).
+[EF Core Optimistic Concurrency: Stop Lost Updates with Tokens and ExecuteUpdate](https://dotnetacademy.dev/lesson/ef-core-optimistic-concurrency-stop-lost-updates-with-tokens-and-executeupdate/511).
 
 ```csharp
 // A concurrency token: EF Core adds it to the UPDATE's WHERE clause.
