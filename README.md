@@ -1,6 +1,6 @@
 # EF Core: Stop Check-Then-Write Races with a Filtered Unique Index
 
-Lesson: _link added after publishing_
+Lesson: [EF Core: Stop Check-Then-Write Races with a Filtered Unique Index](https://dotnetacademy.dev/lesson/ef-core-stop-check-then-write-races-with-a-filtered-unique-index/593)
 
 Eight requests try to borrow the same tool at the same moment. With only an `AnyAsync` check, all eight get it. A filtered unique index lets the database accept one open loan per tool and reject the rest, while returned loans stay unlimited.
 
