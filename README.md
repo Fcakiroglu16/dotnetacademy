@@ -2,7 +2,7 @@
 
 ![cover](cover.png)
 
-Lesson: https://dotnetacademy.dev/ (link added after publishing)
+Lesson: [.NET 11 TryParsePartial: Parse Numbers Without Substrings](https://dotnetacademy.dev/lesson/net-11-tryparsepartial-parse-numbers-without-substrings/594)
 
 .NET 11 adds `TryParsePartial` to the numeric types. It parses the number at the start of the input, stops at the first character that does not belong to it, and tells you how many characters it consumed. A line such as `21.5C,40%,1013hPa` can then be read by walking one span, with no `Split` and no `Substring`.
 
