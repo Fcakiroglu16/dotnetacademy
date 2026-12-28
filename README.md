@@ -2,7 +2,7 @@
 
 ![cover](cover.png)
 
-Lesson: https://dotnetacademy.dev/ (link added after publishing)
+Lesson: [MapStaticAssets in ASP.NET Core: Brotli, ETags and Fingerprinted URLs](https://dotnetacademy.dev/lesson/mapstaticassets-in-aspnet-core-brotli-etags-and-fingerprinted-urls/595)
 
 `MapStaticAssets()` serves `wwwroot` files from a manifest built at build and publish time. Each asset is precompressed (gzip in development, gzip and Brotli at publish), gets a content-based ETag, and gets a fingerprinted URL that is cached for a year. `UseStaticFiles()` does none of that. This sample serves the same 55 KB stylesheet both ways and prints what the browser receives.
 
