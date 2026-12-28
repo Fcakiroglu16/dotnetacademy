@@ -49,6 +49,7 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [Cancellation: Stop Work When the Client Hangs Up](https://dotnetacademy.dev/lesson/cancellation-in-aspnet-core-stop-work-when-the-client-hangs-up/507) | [`aspnet-request-aborted`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-request-aborted) |
 | [Traces Across Background Work: ActivityContext and ActivityLink](https://dotnetacademy.dev/lesson/traces-across-background-work-activitycontext-and-activitylink-in-net/508) | [`otel-activitylink-background-work`](https://github.com/Fcakiroglu16/dotnetacademy/tree/otel-activitylink-background-work) |
 | [Request Decompression: Accept gzip and zstd Uploads](https://dotnetacademy.dev/lesson/aspnet-core-11-request-decompression-accept-gzip-and-zstd-uploads/510) | [`aspnet11-request-decompression`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet11-request-decompression) |
+| [TryParsePartial: Parse Numbers Without Substrings](https://dotnetacademy.dev/lesson/net-11-tryparsepartial-parse-numbers-without-substrings/594) | [`dotnet11-partial-number-parsing`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-partial-number-parsing) |
 
 ## ASP.NET Core Security
 
