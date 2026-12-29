@@ -22,6 +22,7 @@ Each lesson lives on its own branch. `main` only holds this index.
 | Lesson | Branch |
 | --- | --- |
 | [A New string Overload Can Hijack JsonNode Calls](https://dotnetacademy.dev/lesson/c-overload-resolution-a-new-string-overload-can-hijack-jsonnode-calls/506) | [`csharp-string-overload-trap`](https://github.com/Fcakiroglu16/dotnetacademy/tree/csharp-string-overload-trap) |
+| [Disposing a ref struct: Pattern-Based using and IDisposable](https://dotnetacademy.dev/lesson/disposing-a-ref-struct-in-c-pattern-based-using-and-idisposable/603) | [`csharp-ref-struct-disposal`](https://github.com/Fcakiroglu16/dotnetacademy/tree/csharp-ref-struct-disposal) |
 
 ## .NET 11 and ASP.NET Core 11
 
@@ -47,6 +48,7 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [Async Validation in Minimal APIs](https://dotnetacademy.dev/lesson/aspnet-core-11-async-validation-database-checks-before-your-minimal-api-runs/503) | [`aspnet11-async-validation`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet11-async-validation) |
 | [Hot Chocolate 16 Opt-In Features](https://dotnetacademy.dev/lesson/hot-chocolate-16-opt-in-features-ship-graphql-fields-before-they-are-stable/504) | [`hotchocolate16-opt-in-features`](https://github.com/Fcakiroglu16/dotnetacademy/tree/hotchocolate16-opt-in-features) |
 | [Cancellation: Stop Work When the Client Hangs Up](https://dotnetacademy.dev/lesson/cancellation-in-aspnet-core-stop-work-when-the-client-hangs-up/507) | [`aspnet-request-aborted`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-request-aborted) |
+| [Request Timeouts: The Middleware Signals, Your Code Stops](https://dotnetacademy.dev/lesson/aspnet-core-request-timeouts-the-middleware-signals-your-code-stops/602) | [`aspnet-request-timeouts`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-request-timeouts) |
 | [Traces Across Background Work: ActivityContext and ActivityLink](https://dotnetacademy.dev/lesson/traces-across-background-work-activitycontext-and-activitylink-in-net/508) | [`otel-activitylink-background-work`](https://github.com/Fcakiroglu16/dotnetacademy/tree/otel-activitylink-background-work) |
 | [Request Decompression: Accept gzip and zstd Uploads](https://dotnetacademy.dev/lesson/aspnet-core-11-request-decompression-accept-gzip-and-zstd-uploads/510) | [`aspnet11-request-decompression`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet11-request-decompression) |
 | [TryParsePartial: Parse Numbers Without Substrings](https://dotnetacademy.dev/lesson/net-11-tryparsepartial-parse-numbers-without-substrings/594) | [`dotnet11-partial-number-parsing`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-partial-number-parsing) |
