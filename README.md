@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-[ASP.NET Core Request Timeouts: The Middleware Signals, Your Code Stops](LESSON_URL).
+[ASP.NET Core Request Timeouts: The Middleware Signals, Your Code Stops](https://dotnetacademy.dev/lesson/aspnet-core-request-timeouts-the-middleware-signals-your-code-stops/602).
 
 ```csharp
 builder.Services.AddRequestTimeouts(options =>
