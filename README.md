@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-[Disposing a ref struct in C#: Pattern-Based using and IDisposable](LESSON_URL).
+[Disposing a ref struct in C#: Pattern-Based using and IDisposable](https://dotnetacademy.dev/lesson/disposing-a-ref-struct-in-c-pattern-based-using-and-idisposable/603).
 
 ```csharp
 public ref struct PooledBuffer          // no IDisposable
