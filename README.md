@@ -2,7 +2,7 @@
 
 ![cover](cover.png)
 
-Lesson: [.NET 11 Decimal Conversion and Math.Round: Same Code, Different Numbers](https://dotnetacademy.dev)
+Lesson: [.NET 11 Decimal Conversion and Math.Round: Same Code, Different Numbers](https://dotnetacademy.dev/lesson/net-11-decimal-conversion-and-mathround-same-code-different-numbers/604)
 
 .NET 11 makes `(decimal)double` and `Math.Round(double, digits)` work on the exact binary value that a `double` holds. `(decimal)1.23` is now `1.2299999999999999822364316060`, and `Math.Round(655.925, 2, MidpointRounding.AwayFromZero)` is now `655.92`. There is no compiler error and no warning: only the numbers change.
 
