@@ -2,7 +2,7 @@
 
 ![cover](cover.png)
 
-Lesson: [Captive Dependencies in .NET DI: When a Singleton Holds a Scoped Service](https://dotnetacademy.dev)
+Lesson: [Captive Dependencies in .NET DI: When a Singleton Holds a Scoped Service](https://dotnetacademy.dev/lesson/captive-dependencies-in-net-di-when-a-singleton-holds-a-scoped-service/605)
 
 A singleton that takes a scoped service in its constructor keeps that one instance for the life of the app. Every request then shares it. This sample shows the leak, makes the container reject it at startup with `ValidateScopes` and `ValidateOnBuild`, and fixes it with `IServiceScopeFactory`.
 
