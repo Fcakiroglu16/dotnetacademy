@@ -2,7 +2,7 @@
 
 ![cover](cover.png)
 
-Lesson: _link added after publishing_
+Lesson: [.NET 11 In-Process Crash Reports: Read Your App's Last Words as JSON](https://dotnetacademy.dev/lesson/net-11-in-process-crash-reports-read-your-apps-last-words-as-json/646)
 
 When a .NET 11 process crashes on Linux or macOS, the runtime can write a short crash report from inside the dying process: the signal, every thread, the crashing thread's managed stack and the loaded modules. No dump file and no `createdump`. One environment variable prints it to stderr; a second one also saves it as JSON.
 
