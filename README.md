@@ -55,6 +55,7 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [TryParsePartial: Parse Numbers Without Substrings](https://dotnetacademy.dev/lesson/net-11-tryparsepartial-parse-numbers-without-substrings/594) | [`dotnet11-partial-number-parsing`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-partial-number-parsing) |
 | [MapStaticAssets: Brotli, ETags and Fingerprinted URLs](https://dotnetacademy.dev/lesson/mapstaticassets-in-aspnet-core-brotli-etags-and-fingerprinted-urls/595) | [`aspnet-map-static-assets`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-map-static-assets) |
 | [Decimal Conversion and Math.Round: Same Code, Different Numbers](https://dotnetacademy.dev/lesson/net-11-decimal-conversion-and-mathround-same-code-different-numbers/604) | [`dotnet11-decimal-conversion-rounding`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-decimal-conversion-rounding) |
+| [Server-Sent Events: Push Live State Without a Restart](https://dotnetacademy.dev/lesson/aspnet-core-server-sent-events-push-live-state-without-a-restart/645) | [`aspnet-server-sent-events`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-server-sent-events) |
 
 ## ASP.NET Core Security
 
