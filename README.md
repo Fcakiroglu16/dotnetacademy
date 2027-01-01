@@ -2,7 +2,7 @@
 
 ![cover](cover.png)
 
-Sample for the dotnetacademy.dev lesson **ASP.NET Core Server-Sent Events: Push Live State Without a Restart** (link added when the lesson is published).
+Sample for the dotnetacademy.dev lesson [ASP.NET Core Server-Sent Events: Push Live State Without a Restart](https://dotnetacademy.dev/lesson/aspnet-core-server-sent-events-push-live-state-without-a-restart/645).
 
 A minimal API streams entitlement snapshots with `TypedResults.ServerSentEvents`. A client in the same process reads the stream with `SseParser` and swaps its in-memory state each time the plan changes, with no restart and no polling.
 
