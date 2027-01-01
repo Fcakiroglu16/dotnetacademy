@@ -86,6 +86,7 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [EF Core Optimistic Concurrency: Stop Lost Updates with Tokens and ExecuteUpdate](https://dotnetacademy.dev/lesson/ef-core-optimistic-concurrency-stop-lost-updates-with-tokens-and-executeupdate/511) | [`efcore-optimistic-concurrency`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore-optimistic-concurrency) |
 | [Keyset Pagination in EF Core: Fast Deep Pages with a Cursor](https://dotnetacademy.dev/lesson/keyset-pagination-in-ef-core-fast-deep-pages-with-a-cursor/512) | [`efcore-keyset-pagination`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore-keyset-pagination) |
 | [EF Core: Stop Check-Then-Write Races with a Filtered Unique Index](https://dotnetacademy.dev/lesson/ef-core-stop-check-then-write-races-with-a-filtered-unique-index/593) | [`efcore-filtered-unique-index`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore-filtered-unique-index) |
+| [EF Core Named Query Filters: Lift Soft Delete, Keep the Tenant Filter](https://dotnetacademy.dev/lesson/ef-core-named-query-filters-lift-soft-delete-keep-the-tenant-filter/644) | [`efcore-named-query-filters`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore-named-query-filters) |
 
 ## Unit Testing in .NET
 
