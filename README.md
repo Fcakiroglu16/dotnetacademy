@@ -2,7 +2,7 @@
 
 ![cover](cover.png)
 
-Sample for the dotnetacademy.dev lesson **EF Core Named Query Filters: Lift Soft Delete, Keep the Tenant Filter** (link added when the lesson is published).
+Sample for the dotnetacademy.dev lesson [EF Core Named Query Filters: Lift Soft Delete, Keep the Tenant Filter](https://dotnetacademy.dev/lesson/ef-core-named-query-filters-lift-soft-delete-keep-the-tenant-filter/644).
 
 An `Invoice` entity has two global query filters: one hides soft-deleted rows, the other limits every query to the current tenant. Giving each filter a name lets an archive view turn off only the soft-delete rule while the tenant rule keeps working.
 
