@@ -56,6 +56,7 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [MapStaticAssets: Brotli, ETags and Fingerprinted URLs](https://dotnetacademy.dev/lesson/mapstaticassets-in-aspnet-core-brotli-etags-and-fingerprinted-urls/595) | [`aspnet-map-static-assets`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-map-static-assets) |
 | [Decimal Conversion and Math.Round: Same Code, Different Numbers](https://dotnetacademy.dev/lesson/net-11-decimal-conversion-and-mathround-same-code-different-numbers/604) | [`dotnet11-decimal-conversion-rounding`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-decimal-conversion-rounding) |
 | [Server-Sent Events: Push Live State Without a Restart](https://dotnetacademy.dev/lesson/aspnet-core-server-sent-events-push-live-state-without-a-restart/645) | [`aspnet-server-sent-events`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-server-sent-events) |
+| [In-Process Crash Reports: Read Your App's Last Words as JSON](https://dotnetacademy.dev/lesson/net-11-in-process-crash-reports-read-your-apps-last-words-as-json/646) | [`dotnet11-crash-reports`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-crash-reports) |
 
 ## ASP.NET Core Security
 
