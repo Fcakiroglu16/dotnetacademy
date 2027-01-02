@@ -57,6 +57,7 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [Decimal Conversion and Math.Round: Same Code, Different Numbers](https://dotnetacademy.dev/lesson/net-11-decimal-conversion-and-mathround-same-code-different-numbers/604) | [`dotnet11-decimal-conversion-rounding`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-decimal-conversion-rounding) |
 | [Server-Sent Events: Push Live State Without a Restart](https://dotnetacademy.dev/lesson/aspnet-core-server-sent-events-push-live-state-without-a-restart/645) | [`aspnet-server-sent-events`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-server-sent-events) |
 | [In-Process Crash Reports: Read Your App's Last Words as JSON](https://dotnetacademy.dev/lesson/net-11-in-process-crash-reports-read-your-apps-last-words-as-json/646) | [`dotnet11-crash-reports`](https://github.com/Fcakiroglu16/dotnetacademy/tree/dotnet11-crash-reports) |
+| [Response Compression Over HTTPS: Two Silent Defaults](https://dotnetacademy.dev/lesson/aspnet-core-response-compression-over-https-two-silent-defaults/648) | [`aspnet-response-compression-https`](https://github.com/Fcakiroglu16/dotnetacademy/tree/aspnet-response-compression-https) |
 
 ## ASP.NET Core Security
 
@@ -89,6 +90,7 @@ Each lesson lives on its own branch. `main` only holds this index.
 | [Keyset Pagination in EF Core: Fast Deep Pages with a Cursor](https://dotnetacademy.dev/lesson/keyset-pagination-in-ef-core-fast-deep-pages-with-a-cursor/512) | [`efcore-keyset-pagination`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore-keyset-pagination) |
 | [EF Core: Stop Check-Then-Write Races with a Filtered Unique Index](https://dotnetacademy.dev/lesson/ef-core-stop-check-then-write-races-with-a-filtered-unique-index/593) | [`efcore-filtered-unique-index`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore-filtered-unique-index) |
 | [EF Core Named Query Filters: Lift Soft Delete, Keep the Tenant Filter](https://dotnetacademy.dev/lesson/ef-core-named-query-filters-lift-soft-delete-keep-the-tenant-filter/644) | [`efcore-named-query-filters`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore-named-query-filters) |
+| [EF Core Retries Without Double Charges: Verify the Commit First](https://dotnetacademy.dev/lesson/ef-core-retries-without-double-charges-verify-the-commit-first/647) | [`efcore-retry-commit-verification`](https://github.com/Fcakiroglu16/dotnetacademy/tree/efcore-retry-commit-verification) |
 
 ## Unit Testing in .NET
 
