@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-[ASP.NET Core Response Compression Over HTTPS: Two Silent Defaults](LESSON_URL).
+[ASP.NET Core Response Compression Over HTTPS: Two Silent Defaults](https://dotnetacademy.dev/lesson/aspnet-core-response-compression-over-https-two-silent-defaults/648).
 
 ```csharp
 builder.Services.AddResponseCompression(options =>
