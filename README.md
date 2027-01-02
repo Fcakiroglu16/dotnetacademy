@@ -3,7 +3,7 @@
 ![cover](cover.png)
 
 Source code for the dotnetacademy.dev lesson
-[EF Core Retries Without Double Charges: Verify the Commit First](LESSON_URL).
+[EF Core Retries Without Double Charges: Verify the Commit First](https://dotnetacademy.dev/lesson/ef-core-retries-without-double-charges-verify-the-commit-first/647).
 
 ```csharp
 var strategy = db.Database.CreateExecutionStrategy();
